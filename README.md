@@ -17,7 +17,7 @@
 1. 从 GitHub 页面复制仓库地址，克隆项目：
 
    ```bash
-   git clone https://github.com/Ayi914/paperchecker.git local-agent
+   git clone https://rokia258.github.io local-agent
    cd local-agent
    ```
 
